@@ -15,8 +15,8 @@
 	"Seasonal": [
 		{
 			"Name": "HugeDamageTest",
-			"StartUTC": "2026-08-28T11:49:17Z",
-			"EndUTC": "2026-08-29T11:49:17Z",
+			"StartUTC": "2026-08-29T11:49:17Z",
+			"EndUTC": "2026-08-30T11:49:17Z",
 			"Ints": {
 			},
 			"Floats": {
