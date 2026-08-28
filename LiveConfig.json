@@ -1,0 +1,44 @@
+{
+	"Main": {
+		"Ints": {
+		},
+		"Floats": {
+		},
+		"Bools": {
+			"FriendlyFireEnabled": false,
+		},
+		"Strings": {
+		}
+	},
+
+	"Seasonal": [
+		{
+			"Name": "HalloweenDoubleDamage",
+			"StartUTC": "2026-10-25T00:00:00Z",
+			"EndUTC": "2026-11-01T00:00:00Z",
+			"Ints": {
+			},
+			"Floats": {
+			},
+			"Bools": {
+				"FriendlyFireEnabled": false,
+			},
+			"Strings": {
+			}
+		},
+		{
+			"Name": "DoubleXPWeekend",
+			"StartUTC": "2026-09-05T00:00:00Z",
+			"EndUTC": "2026-09-07T23:59:59Z",
+			"Ints": {
+			},
+			"Floats": {
+			},
+			"Bools": {
+				"FriendlyFireEnabled": false,
+			},
+			"Strings": {
+			}
+		}
+	]
+}
