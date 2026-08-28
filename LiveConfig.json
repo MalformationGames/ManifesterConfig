@@ -20,6 +20,7 @@
 			"Ints": {
 			},
 			"Floats": {
+				"GlobalWeaponDamageMultiplier": 400.0
 			},
 			"Bools": {
 				"FriendlyFireEnabled": false
