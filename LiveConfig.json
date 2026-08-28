@@ -6,7 +6,7 @@
 			"GlobalWeaponDamageMultiplier": 400.0
 		},
 		"Bools": {
-			"FriendlyFireEnabled": false,
+			"FriendlyFireEnabled": false
 		},
 		"Strings": {
 		}
@@ -22,7 +22,7 @@
 			"Floats": {
 			},
 			"Bools": {
-				"FriendlyFireEnabled": false,
+				"FriendlyFireEnabled": false
 			},
 			"Strings": {
 			}
@@ -36,7 +36,7 @@
 			"Floats": {
 			},
 			"Bools": {
-				"FriendlyFireEnabled": false,
+				"FriendlyFireEnabled": false
 			},
 			"Strings": {
 			}
