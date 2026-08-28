@@ -3,7 +3,7 @@
 		"Ints": {
 		},
 		"Floats": {
-			"GlobalWeaponDamageMultiplier": 400.0
+			"GlobalWeaponDamageMultiplier": 1.0
 		},
 		"Bools": {
 			"FriendlyFireEnabled": false
@@ -14,9 +14,9 @@
 
 	"Seasonal": [
 		{
-			"Name": "HalloweenDoubleDamage",
-			"StartUTC": "2026-10-25T00:00:00Z",
-			"EndUTC": "2026-11-01T00:00:00Z",
+			"Name": "HugeDamageTest",
+			"StartUTC": "2026-08-28T11:49:17Z",
+			"EndUTC": "2026-08-29T11:49:17Z",
 			"Ints": {
 			},
 			"Floats": {
