@@ -3,7 +3,7 @@
 		"Ints": {
 		},
 		"Floats": {
-			"GlobalWeaponDamageMultiplier": 1.0
+			"GlobalWeaponDamageMultiplier": 1.0,
 			"EnemyHeadScale": 1.0
 		},
 		"Bools": {
@@ -45,6 +45,20 @@
 		},
 		{
 			"Name": "InukawaVillageDay",
+			"StartUTC": "2026-09-11T00:00:00Z",
+			"EndUTC": "2026-09-12T00:00:00Z",
+			"Ints": {
+			},
+			"Floats": {
+			},
+			"Bools": {
+				"FriendlyFireEnabled": false
+			},
+			"Strings": {
+			}
+		},
+		{
+			"Name": "GothenburgDay",
 			"StartUTC": "2026-09-11T00:00:00Z",
 			"EndUTC": "2026-09-12T00:00:00Z",
 			"Ints": {
