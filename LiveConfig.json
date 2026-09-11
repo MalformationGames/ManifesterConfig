@@ -44,7 +44,7 @@
 			}
 		},
 		{
-			"Name": "InukawaVillageDay",
+			"Name": "EnableInukawaVillageScenario",
 			"StartUTC": "2026-09-11T00:00:00Z",
 			"EndUTC": "2026-09-12T00:00:00Z",
 			"Ints": {
@@ -58,7 +58,7 @@
 			}
 		},
 		{
-			"Name": "GothenburgDay",
+			"Name": "EnableGothenburgScenario",
 			"StartUTC": "2026-09-11T00:00:00Z",
 			"EndUTC": "2026-09-12T00:00:00Z",
 			"Ints": {
